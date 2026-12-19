@@ -30,7 +30,7 @@ NICKNAME = "Bachi Darling"
 
 # Next birthday countdown target (month: 1-12, day: 1-31)
 BIRTHDAY_MONTH = 12
-BIRTHDAY_DAY = 25
+BIRTHDAY_DAY = 20
 
 # Wishes from the whole gang (add, edit, or remove as many as you like!)
 WISHES = [
